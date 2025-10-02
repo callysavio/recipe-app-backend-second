@@ -1,0 +1,707 @@
+{
+  "webApps": [
+    {
+      "id": 1,
+      "title": "Fetchmonie Business",
+      "image": "/assets/images/fetchMonie.svg",
+      "description": "We partnered with Fetchmonie to design and develop a scalable payment gateway that simplifies digital transactions for both individuals and businesses.",
+      "slug": "fetchmonie-business",
+      "category": "Fintech",
+      "client": "Fetchmonie Technologies",
+      "industry": "Fintech",
+      "projectType": "Web App Development",
+      "duration": "4 Months",
+      "services": [
+        "UI/UX Design",
+        "Frontend & Backend Development",
+        "API Integration",
+        "Database Management"
+      ],
+      "challenge": "Creating a secure, scalable payment gateway that could handle high transaction volumes while maintaining user-friendly interfaces across web and mobile platforms.",
+      "solution": "B-CLOUD TECHNOLOGIES worked closely with the client to design and develop a scalable payment infrastructure with responsive web platform, Android/iOS apps, intuitive merchant dashboard, and real-time transaction updates.",
+      "techStack": {
+        "frontend": "React, TailwindCSS",
+        "backend": "Node.js, Express.js",
+        "database": "MySQL",
+        "apis": "Paystack, Flutterwave, Internal API",
+        "hosting": "AWS"
+      },
+      "stats": [
+        "40% increase in merchant signups within the first month",
+        "99.9% uptime achieved within 90 days",
+        "20,000+ successful transactions processed in the first quarter",
+        "Positive feedback from early adopters on speed and ease of use"
+      ],
+      "liveUrl": "https://fetchmonie.com",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "HealthCare Dashboard",
+      "image": "/assets/images/healthcare.svg",
+      "description": "A comprehensive patient management system for healthcare providers with appointment scheduling, medical records, and telemedicine capabilities.",
+      "slug": "healthcare-dashboard",
+      "category": "Healthcare",
+      "client": "MediCare Systems",
+      "industry": "Healthcare",
+      "projectType": "Enterprise Web Application",
+      "duration": "8 Months",
+      "services": [
+        "System Design",
+        "Full-Stack Development",
+        "HIPAA Compliance"
+      ],
+      "challenge": "Creating a HIPAA-compliant system that streamlines patient care while ensuring data security and privacy.",
+      "solution": "We built a secure, scalable healthcare management platform with role-based access, encrypted data storage, and integrated telemedicine features.",
+      "techStack": {
+        "frontend": "Angular, TypeScript",
+        "backend": "Django, Python",
+        "database": "PostgreSQL",
+        "apis": "Twilio, Stripe",
+        "hosting": "AWS with HIPAA compliance"
+      },
+      "stats": [
+        "200+ healthcare providers using the platform",
+        "50% reduction in appointment scheduling time",
+        "99.9% data security compliance",
+        "30% increase in patient satisfaction"
+      ],
+      "liveUrl": "https://healthcare-dashboard.com",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "E-Commerce Marketplace",
+      "image": "/assets/images/ecommerce.svg",
+      "description": "A multi-vendor marketplace platform connecting buyers and sellers with advanced search, payment processing, and inventory management.",
+      "slug": "ecommerce-marketplace",
+      "category": "E-Commerce",
+      "client": "MarketPlace Inc",
+      "industry": "Retail Technology",
+      "projectType": "Marketplace Development",
+      "duration": "5 Months",
+      "services": [
+        "Platform Architecture",
+        "Payment Integration",
+        "Vendor Management"
+      ],
+      "challenge": "Building a scalable marketplace that could handle multiple vendors, complex inventory management, and secure payments.",
+      "solution": "We developed a robust multi-vendor platform with advanced search capabilities, automated vendor onboarding, and comprehensive analytics.",
+      "techStack": {
+        "frontend": "React, Next.js",
+        "backend": "Node.js, Express",
+        "database": "MongoDB",
+        "apis": "Stripe, PayPal, Shipping APIs",
+        "hosting": "Vercel, AWS"
+      },
+      "stats": [
+        "1000+ vendors onboarded in first quarter",
+        "₦50M+ in transactions processed",
+        "40% increase in conversion rates",
+        "24/7 platform availability"
+      ],
+      "liveUrl": "https://marketplace-platform.com",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "Real Estate Portal",
+      "image": "/assets/images/realestate.svg",
+      "description": "A comprehensive real estate platform for property listings, virtual tours, and connecting buyers with sellers and agents.",
+      "slug": "real-estate-portal",
+      "category": "Real Estate",
+      "client": "PropTech Nigeria",
+      "industry": "Real Estate Technology",
+      "projectType": "Property Management Platform",
+      "duration": "7 Months",
+      "services": [
+        "Web Development",
+        "Mobile App",
+        "Virtual Tour Integration"
+      ],
+      "challenge": "Creating an immersive property viewing experience with virtual tours and advanced search filters.",
+      "solution": "We built a feature-rich platform with 360° virtual tours, AI-powered property recommendations, and integrated mortgage calculators.",
+      "techStack": {
+        "frontend": "React, Three.js",
+        "backend": "Python, FastAPI",
+        "database": "PostgreSQL",
+        "apis": "Google Maps, Virtual Tour APIs",
+        "hosting": "AWS, CloudFront"
+      },
+      "stats": [
+        "10,000+ property listings",
+        "300% increase in virtual tour engagement",
+        "85% lead conversion rate",
+        "50+ real estate agencies partnered"
+      ],
+      "liveUrl": "https://realestate-portal.com",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "Logistics Management System",
+      "image": "/assets/images/logistics.svg",
+      "description": "End-to-end logistics solution for package tracking, route optimization, and delivery management with real-time GPS tracking.",
+      "slug": "logistics-management-system",
+      "category": "Logistics",
+      "client": "LogiFlow Systems",
+      "industry": "Logistics & Supply Chain",
+      "projectType": "Enterprise Management System",
+      "duration": "6 Months",
+      "services": [
+        "System Architecture",
+        "GPS Integration",
+        "Route Optimization"
+      ],
+      "challenge": "Optimizing delivery routes while providing real-time tracking and managing complex logistics operations.",
+      "solution": "We developed an intelligent logistics platform with AI-powered route optimization, real-time tracking, and predictive analytics.",
+      "techStack": {
+        "frontend": "Vue.js, Leaflet.js",
+        "backend": "Node.js, GraphQL",
+        "database": "PostgreSQL, Redis",
+        "apis": "Google Maps, GPS Tracking APIs",
+        "hosting": "AWS, Docker"
+      },
+      "stats": [
+        "40% reduction in delivery time",
+        "95% on-time delivery rate",
+        "60% fuel cost savings",
+        "500+ delivery vehicles tracked"
+      ],
+      "liveUrl": "https://logistics-system.com",
+      "featured": false
+    },
+
+    {
+      "id": 19,
+      "title": "CloseSeller-TV",
+      "image": "/assets/images/closesellertv.svg",
+      "description": "Award‑winning media brand in Abakaliki bridging the gap between brands, businesses, and service providers. Platform includes dynamic ticketing, media content, and a full admin dashboard with roles/permissions.",
+      "slug": "closeseller-tv",
+      "category": "Media & Entertainment",
+      "client": "CloseSeller-TV",
+      "industry": "Media",
+      "projectType": "Corporate Website & Admin Portal",
+      "duration": "5 Months",
+      "services": [
+        "Visual Design",
+        "Frontend & Backend Development",
+        "Digital Marketing Integrations",
+        "Media Management",
+        "Ticketing System",
+        "Role-Based Admin Dashboard"
+      ],
+      "challenge": "Unifying media publishing, advertising, and live event ticketing in one seamless experience while keeping operations manageable via an admin suite.",
+      "solution": "We built a modular platform with a CMS for blog/programs, a dynamic ticketing and validation workflow, Paystack payments, and granular roles/permissions for content, finance, and operations teams.",
+      "techStack": {
+        "frontend": "Next.js, TailwindCSS",
+        "backend": "Node.js, Express.js",
+        "database": "MongoDB",
+        "apis": "Paystack, Social Sharing APIs, Internal CMS API",
+        "hosting": "Vercel, AWS"
+      },
+      "features": [
+        "Ticket Sales & Management",
+        "Paystack Payments",
+        "Full Blog & Programs",
+        "Admin Dashboard (RBAC)"
+      ],
+      "stats": [
+        "3x faster event check‑ins with QR validation",
+        "99.9% uptime during campaign season",
+        "50% reduction in manual ticket reconciliation"
+      ],
+      "liveUrl": null,
+      "featured": true
+    },
+    {
+      "id": 20,
+      "title": "MobWatch",
+      "image": "/assets/images/mobwatch.svg",
+      "description": "A public digital archive documenting mob justice incidents in Nigeria to promote accountability and truth, with maps, case management, and emailing system.",
+      "slug": "mobwatch",
+      "category": "Civic Tech",
+      "client": "MobWatch Initiative",
+      "industry": "Human Rights",
+      "projectType": "Data Archive & Case Management Web App",
+      "duration": "6 Months",
+      "services": [
+        "Information Architecture",
+        "Full‑Stack Development",
+        "Email & Notifications",
+        "Map Visualization",
+        "Admin Dashboard"
+      ],
+      "challenge": "Designing a sensitive, verifiable archive that supports geospatial visualization and secure moderation of submissions starting from May 2022 to present.",
+      "solution": "Implemented a submission workflow with verification statuses, map plotting for incidents, advanced filtering, and RBAC‑enabled admin for triage, review, and publication. Added digest emails and alerts.",
+      "techStack": {
+        "frontend": "React, Leaflet.js",
+        "backend": "Node.js, Express.js",
+        "database": "PostgreSQL",
+        "apis": "Mapbox/Google Maps, Nodemailer",
+        "hosting": "AWS, Docker"
+      },
+      "features": [
+        "Cases Archive & Management",
+        "Emailing Features",
+        "Interactive Maps for Cases"
+      ],
+      "stats": [
+        "1,500+ cases curated since 2022",
+        "Sub‑10s geo‑filter queries on 10k+ records",
+        "Automated weekly case digests to stakeholders"
+      ],
+      "liveUrl": null,
+      "featured": true
+    },
+    {
+      "id": 21,
+      "title": "Tomorrow Is A Girl Foundation",
+      "image": "/assets/images/tiagf.svg",
+      "description": "NGO focused on girl‑child education, rights, health, and women empowerment with donations, blog, events, and a full admin dashboard.",
+      "slug": "tomorrow-is-a-girl-foundation",
+      "category": "Nonprofit / NGO",
+      "client": "Tomorrow Is A Girl Foundation",
+      "industry": "Nonprofit",
+      "projectType": "NGO Website & Donations",
+      "duration": "4 Months",
+      "services": [
+        "Web Design & Development",
+        "Donations Integration",
+        "Content Management",
+        "Admin Dashboard"
+      ],
+      "challenge": "Enable seamless local and international donations while maintaining transparency and easy content publishing for programs and blog.",
+      "solution": "Integrated Flutterwave and PayPal for donations with receipts, set up a CMS for blog/events, and implemented role‑based admin for comms and finance.",
+      "techStack": {
+        "frontend": "React, TailwindCSS",
+        "backend": "Node.js, Express.js",
+        "database": "MySQL",
+        "apis": "Flutterwave, PayPal",
+        "hosting": "AWS, CloudFront"
+      },
+      "features": [
+        "Donations (Flutterwave & PayPal)",
+        "Full Blog",
+        "Events/Programs",
+        "Admin Dashboard"
+      ],
+      "stats": [
+        "70% growth in donor conversions after launch",
+        "Automated receipts & exportable donor reports",
+        "<2 min average donation completion time"
+      ],
+      "liveUrl": null,
+      "featured": false
+    },
+    {
+      "id": 22,
+      "title": "Healthy And Smart Children Foundation",
+      "image": "/assets/images/hascf.svg",
+      "description": "NGO site powering child education and health initiatives with donations, blog, events, and admin tools for outreach programs.",
+      "slug": "healthy-and-smart-children-foundation",
+      "category": "Nonprofit / NGO",
+      "client": "Healthy And Smart Children Foundation",
+      "industry": "Nonprofit",
+      "projectType": "NGO Website & Donations",
+      "duration": "3 Months",
+      "services": [
+        "UI/UX Design",
+        "Full‑Stack Development",
+        "Payments Integration",
+        "Content Management",
+        "Admin Dashboard"
+      ],
+      "challenge": "Provide a donation experience optimized for Nigerian donors while keeping program content fresh and measurable.",
+      "solution": "Integrated Paystack for quick local payments, added CMS modules for blog/events, and dashboards for tracking outreach metrics.",
+      "techStack": {
+        "frontend": "Next.js, TailwindCSS",
+        "backend": "Node.js, Express.js",
+        "database": "MongoDB",
+        "apis": "Paystack",
+        "hosting": "Vercel, AWS S3"
+      },
+      "features": [
+        "Donations (Paystack)",
+        "Full Blog",
+        "Events/Programs",
+        "Admin Dashboard"
+      ],
+      "stats": [
+        "2x donation completion rate vs. legacy flow",
+        "CMS reduced content publishing time by 60%",
+        "Real‑time donation tracking and exports"
+      ],
+      "liveUrl": null,
+      "featured": false
+    },
+    {
+      "id": 23,
+      "title": "The Ogeri Health Foundation (OHF)",
+      "image": "/assets/images/ogeri-health-foundation.svg",
+      "description": "Public health NGO platform focusing on preventive care and chronic disease management with donations, transparency features, and volunteer engagement.",
+      "slug": "ogeri-health-foundation",
+      "category": "Nonprofit / NGO",
+      "client": "The Ogeri Health Foundation",
+      "industry": "Public Health",
+      "projectType": "NGO Website & Admin Portal",
+      "duration": "4 Months",
+      "services": [
+        "Web Development",
+        "Donor & Volunteer Portals",
+        "Payments Integration",
+        "Admin & RBAC"
+      ],
+      "challenge": "Drive donor trust and broaden reach while giving staff granular control over programs and reports.",
+      "solution": "Built a transparent donations pipeline with Flutterwave/PayPal, volunteer onboarding workflows, and RBAC‑driven admin for programs, reports, and stakeholders.",
+      "techStack": {
+        "frontend": "React, TailwindCSS",
+        "backend": "Node.js, Express.js",
+        "database": "PostgreSQL",
+        "apis": "Flutterwave, PayPal",
+        "hosting": "AWS"
+      },
+      "features": [
+        "Donations (Flutterwave & PayPal)",
+        "Full Blog",
+        "Events/Programs",
+        "Admin Dashboard (RBAC)"
+      ],
+      "stats": [
+        "Transparent donation ledger boosted repeat donors by 35%",
+        "Volunteer sign‑ups up 2.5x post‑launch",
+        "99.9% uptime with CDN"
+      ],
+      "liveUrl": null,
+      "featured": true
+    }
+  ],
+  "mobileApps": [
+    {
+      "id": 7,
+      "title": "Cycle Wise",
+      "image": "/assets/images/cycleWise.svg",
+      "description": "From intuitive mobile interfaces to high-performance apps, we build mobile experiences that drive engagement and user satisfaction.",
+      "slug": "cycle-wise",
+      "category": "Health & Fitness",
+      "client": "Cycle Wise Inc",
+      "industry": "Health Technology",
+      "projectType": "Mobile App Development",
+      "duration": "4 Months",
+      "services": [
+        "Mobile UI/UX",
+        "iOS & Android Development",
+        "Health Tracking Integration"
+      ],
+      "challenge": "Creating an accurate cycle tracking app with predictive analytics while ensuring user privacy and data security.",
+      "solution": "We developed a comprehensive women's health app with AI-powered predictions, symptom tracking, and educational content.",
+      "techStack": {
+        "frontend": "React Native",
+        "backend": "Node.js, Express",
+        "database": "MongoDB",
+        "apis": "Health APIs, Push Notifications",
+        "hosting": "AWS, App Store, Google Play"
+      },
+      "stats": [
+        "100,000+ downloads in first 6 months",
+        "4.8/5 app store rating",
+        "92% user retention rate",
+        "Featured in Health & Fitness category"
+      ],
+      "liveUrl": "https://apps.apple.com/cyclewise",
+      "featured": true
+    },
+    {
+      "id": 8,
+      "title": "FoodieConnect",
+      "image": "/assets/images/foodie.svg",
+      "description": "A social food delivery app that connects food lovers with local restaurants and enables food sharing within communities.",
+      "slug": "foodie-connect",
+      "category": "Food & Beverage",
+      "client": "FoodieConnect Ltd",
+      "industry": "Food Technology",
+      "projectType": "Social Food App",
+      "duration": "5 Months",
+      "services": [
+        "Mobile Development",
+        "Social Features",
+        "Payment Integration"
+      ],
+      "challenge": "Building a social platform around food delivery while ensuring fast delivery times and community engagement.",
+      "solution": "We created a unique app combining food delivery with social networking, allowing users to share meals and discover new restaurants.",
+      "techStack": {
+        "frontend": "Flutter",
+        "backend": "Python, Django",
+        "database": "PostgreSQL",
+        "apis": "Payment APIs, Maps API",
+        "hosting": "Google Cloud Platform"
+      },
+      "stats": [
+        "50,000+ active users",
+        "200+ restaurant partners",
+        "Average 25-minute delivery time",
+        "4.6/5 user rating"
+      ],
+      "liveUrl": "https://play.google.com/foodieconnect",
+      "featured": false
+    },
+    {
+      "id": 9,
+      "title": "FitTracker Pro",
+      "image": "/assets/images/fittracker.svg",
+      "description": "Comprehensive fitness tracking app with workout planning, nutrition monitoring, and progress analytics for fitness enthusiasts.",
+      "slug": "fittracker-pro",
+      "category": "Fitness",
+      "client": "FitTech Solutions",
+      "industry": "Fitness Technology",
+      "projectType": "Fitness App Development",
+      "duration": "6 Months",
+      "services": [
+        "Mobile Development",
+        "Wearable Integration",
+        "AI Analytics"
+      ],
+      "challenge": "Integrating multiple fitness devices and providing personalized workout recommendations based on user data.",
+      "solution": "We built an all-in-one fitness platform with device synchronization, AI-powered workout suggestions, and comprehensive health analytics.",
+      "techStack": {
+        "frontend": "React Native",
+        "backend": "Ruby on Rails",
+        "database": "PostgreSQL",
+        "apis": "HealthKit, Google Fit, Wearable APIs",
+        "hosting": "Heroku, AWS"
+      },
+      "stats": [
+        "75,000+ active users",
+        "Integration with 20+ fitness devices",
+        "4.7/5 app store rating",
+        "85% user goal achievement rate"
+      ],
+      "liveUrl": "https://fittracker-pro.com",
+      "featured": true
+    },
+    {
+      "id": 10,
+      "title": "StudyBuddy",
+      "image": "/assets/images/studybuddy.svg",
+      "description": "Educational mobile app for students featuring collaborative study groups, flashcards, and progress tracking.",
+      "slug": "study-buddy",
+      "category": "Education",
+      "client": "EduMobile Inc",
+      "industry": "Educational Technology",
+      "projectType": "Educational Mobile App",
+      "duration": "4 Months",
+      "services": [
+        "Mobile UI/UX",
+        "Social Learning Features",
+        "Progress Analytics"
+      ],
+      "challenge": "Creating engaging study tools that promote collaborative learning while tracking individual progress.",
+      "solution": "We developed an interactive study platform with gamification elements, peer-to-peer learning, and adaptive quiz systems.",
+      "techStack": {
+        "frontend": "Ionic, Angular",
+        "backend": "Node.js, Socket.io",
+        "database": "MongoDB",
+        "apis": "Education APIs, Real-time messaging",
+        "hosting": "Firebase, App Distribution"
+      },
+      "stats": [
+        "40,000+ student users",
+        "15 educational institutions partnered",
+        "78% improvement in test scores",
+        "4.5/5 average rating"
+      ],
+      "liveUrl": "https://studybuddy-app.com",
+      "featured": false
+    },
+    {
+      "id": 11,
+      "title": "TravelMate",
+      "image": "/assets/images/travelmate.svg",
+      "description": "Comprehensive travel companion app with itinerary planning, local recommendations, and expense tracking for travelers.",
+      "slug": "travel-mate",
+      "category": "Travel",
+      "client": "Wanderlust Technologies",
+      "industry": "Travel Technology",
+      "projectType": "Travel Planning App",
+      "duration": "5 Months",
+      "services": [
+        "Mobile Development",
+        "Map Integration",
+        "Offline Features"
+      ],
+      "challenge": "Providing comprehensive travel information and functionality even in areas with limited internet connectivity.",
+      "solution": "We created a feature-rich travel app with offline maps, currency conversion, local recommendations, and expense tracking.",
+      "techStack": {
+        "frontend": "React Native",
+        "backend": "Python, Flask",
+        "database": "SQLite, PostgreSQL",
+        "apis": "Google Maps, Weather APIs, Currency APIs",
+        "hosting": "AWS, CloudFront"
+      },
+      "stats": [
+        "30,000+ travelers using the app",
+        "500+ destinations covered",
+        "90% user satisfaction rate",
+        "Available in 12 languages"
+      ],
+      "liveUrl": "https://travelmate-app.com",
+      "featured": false
+    },
+    {
+      "id": 12,
+      "title": "BankingPro",
+      "image": "/assets/images/bankingpro.svg",
+      "description": "Secure mobile banking application with biometric authentication, investment tracking, and financial planning tools.",
+      "slug": "banking-pro",
+      "category": "Finance",
+      "client": "SecureBank Ltd",
+      "industry": "Financial Services",
+      "projectType": "Mobile Banking App",
+      "duration": "8 Months",
+      "services": [
+        "Security Implementation",
+        "Mobile Development",
+        "Compliance"
+      ],
+      "challenge": "Building a highly secure banking app with advanced features while maintaining excellent user experience.",
+      "solution": "We developed a comprehensive banking platform with multi-layer security, investment tools, and AI-powered financial insights.",
+      "techStack": {
+        "frontend": "Native iOS & Android",
+        "backend": "Java, Spring Boot",
+        "database": "Oracle Database",
+        "apis": "Banking APIs, Biometric APIs",
+        "hosting": "On-premise, High Security"
+      },
+      "stats": [
+        "500,000+ active users",
+        "99.99% security compliance",
+        "Zero security incidents",
+        "4.8/5 security rating"
+      ],
+      "liveUrl": "https://banking-pro.com",
+      "featured": true
+    }
+  ],
+  "graphicDesigns": [
+    {
+      "id": 13,
+      "title": "TechFlow Logo",
+      "logo": "/assets/logos/techflow.svg",
+      "slug": "techflow-logo",
+      "category": "Technology",
+      "client": "TechFlow Systems",
+      "industry": "Software Development",
+      "projectType": "Brand Identity Design",
+      "duration": "2 Weeks",
+      "services": [
+        "Logo Design",
+        "Brand Guidelines",
+        "Color Palette"
+      ],
+      "challenge": "Creating a modern, tech-forward identity that represents innovation and reliability.",
+      "solution": "We designed a clean, geometric logo with flowing elements that represent seamless technology integration.",
+      "description": "Modern logo design for a technology company focusing on software solutions and digital transformation.",
+      "featured": true
+    },
+    {
+      "id": 14,
+      "title": "EcoGreen Branding",
+      "logo": "/assets/logos/ecogreen.svg",
+      "slug": "ecogreen-branding",
+      "category": "Environmental",
+      "client": "EcoGreen Solutions",
+      "industry": "Environmental Services",
+      "projectType": "Complete Branding Package",
+      "duration": "1 Month",
+      "services": [
+        "Logo Design",
+        "Brand Identity",
+        "Marketing Materials"
+      ],
+      "challenge": "Conveying environmental responsibility and sustainability through visual design.",
+      "solution": "We created an organic brand identity using natural colors and eco-friendly design elements.",
+      "description": "Comprehensive branding package for an environmental services company promoting sustainability.",
+      "featured": false
+    },
+    {
+      "id": 15,
+      "title": "Minimal Design Co",
+      "logo": "/assets/logos/minimal.svg",
+      "slug": "minimal-design-co",
+      "category": "Design Agency",
+      "client": "Minimal Design Co",
+      "industry": "Creative Services",
+      "projectType": "Logo Design",
+      "duration": "3 Weeks",
+      "services": [
+        "Logo Design",
+        "Typography",
+        "Style Guide"
+      ],
+      "challenge": "Embodying minimalism while maintaining brand recognition and memorability.",
+      "solution": "We crafted a sophisticated, minimal logo that speaks to design excellence and simplicity.",
+      "description": "Minimalist logo design for a creative agency specializing in clean, modern design solutions.",
+      "featured": true
+    },
+    {
+      "id": 16,
+      "title": "FoodHub Brand",
+      "logo": "/assets/logos/foodhub.svg",
+      "slug": "foodhub-brand",
+      "category": "Food & Beverage",
+      "client": "FoodHub Delivery",
+      "industry": "Food Delivery",
+      "projectType": "Brand Identity",
+      "duration": "3 Weeks",
+      "services": [
+        "Logo Design",
+        "App Icon",
+        "Brand Colors"
+      ],
+      "challenge": "Creating an appetizing brand identity that works across digital and physical touchpoints.",
+      "solution": "We developed a warm, inviting brand with food-inspired elements and vibrant colors.",
+      "description": "Brand identity design for a food delivery platform connecting restaurants with customers.",
+      "featured": false
+    },
+    {
+      "id": 17,
+      "title": "FinanceFirst Logo",
+      "logo": "/assets/logos/financefirst.svg",
+      "slug": "financefirst-logo",
+      "category": "Financial Services",
+      "client": "FinanceFirst Advisors",
+      "industry": "Financial Advisory",
+      "projectType": "Professional Logo Design",
+      "duration": "2 Weeks",
+      "services": [
+        "Logo Design",
+        "Business Cards",
+        "Letterhead"
+      ],
+      "challenge": "Conveying trust, professionalism, and financial expertise through visual identity.",
+      "solution": "We created a sophisticated logo combining traditional financial symbols with modern design elements.",
+      "description": "Professional logo design for a financial advisory firm focusing on investment management.",
+      "featured": false
+    },
+    {
+      "id": 18,
+      "title": "ArtSpace Gallery",
+      "logo": "/assets/logos/artspace.svg",
+      "slug": "artspace-gallery",
+      "category": "Arts & Culture",
+      "client": "ArtSpace Gallery",
+      "industry": "Art & Culture",
+      "projectType": "Cultural Brand Design",
+      "duration": "4 Weeks",
+      "services": [
+        "Logo Design",
+        "Exhibition Materials",
+        "Digital Assets"
+      ],
+      "challenge": "Creating a versatile identity that works for diverse art exhibitions and cultural events.",
+      "solution": "We designed a flexible brand system that celebrates creativity while maintaining professional appeal.",
+      "description": "Brand identity for a contemporary art gallery showcasing local and international artists.",
+      "featured": true
+    }
+  ]
+}
